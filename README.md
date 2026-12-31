@@ -64,4 +64,5 @@ server/c/mg-relay --port 9607
 ENDPOINT="TCP://192.168.1.10:9607/" ./build.sh
 ```
 
-A room chosen in the Lobby is kept in the appkey and overrides `ENDPOINT`.
+The build that ships is `ENDPOINT="TCP://fujinet.online:9607/" ./build.sh`;
+without it the address is 127.0.0.1. A room chosen in the Lobby is kept in the appkey and overrides `ENDPOINT`.
